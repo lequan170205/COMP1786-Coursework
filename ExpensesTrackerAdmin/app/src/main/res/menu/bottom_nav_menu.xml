@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/projectList"
+        android:icon="@drawable/ic_project"
+        android:title="@string/nav_projects" />
+
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/nav_search" />
+
+    <item
+        android:id="@+id/sync"
+        android:icon="@drawable/ic_sync"
+        android:title="@string/nav_sync" />
+
+</menu>

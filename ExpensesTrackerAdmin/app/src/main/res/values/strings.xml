@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_projects">Projects</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_sync">Sync</string>
+
+    <!-- Dashboard -->
+    <string name="my_projects">My Projects</string>
+    <string name="project_list_overview_hint">Browse budgets, spending, and status at a glance.</string>
+    <string name="total_budget">Total Budget</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="all">All</string>
+    <string name="active">Active</string>
+    <string name="completed">Completed</string>
+    <string name="on_hold">On Hold</string>
+
+    <!-- Project -->
+    <string name="project_id">Project ID</string>
+    <string name="project_name">Project Name</string>
+    <string name="project_description">Project Description</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="project_manager">Project Manager</string>
+    <string name="project_status">Project Status</string>
+    <string name="project_budget">Project Budget</string>
+    <string name="special_requirements">Special Requirements</string>
+    <string name="client_department">Client / Department</string>
+    <string name="add_project">Add Project</string>
+    <string name="edit_project">Edit Project</string>
+    <string name="delete_project">Delete Project</string>
+    <string name="project_details">Project Details</string>
+    <string name="confirm_project">Confirm &amp; Save Project</string>
+    <string name="manage_expenses">Manage Expenses</string>
+
+    <!-- Project Status -->
+    <string name="status_active">Active</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_on_hold">On Hold</string>
+
+    <!-- Validation -->
+    <string name="err_required">This field is required</string>
+    <string name="err_project_name">Please enter the project name</string>
+    <string name="err_project_description">Please enter the project description</string>
+    <string name="err_start_date">Please select a start date</string>
+    <string name="err_end_date">Please select an end date</string>
+    <string name="err_end_after_start">End date must be after start date</string>
+    <string name="err_manager">Please enter the project manager</string>
+    <string name="err_budget">Please enter a valid budget</string>
+    <string name="err_budget_positive">Budget must be greater than 0</string>
+
+    <!-- Expense -->
+    <string name="expense_id">Expense ID</string>
+    <string name="date_of_expense">Date of Expense</string>
+    <string name="amount">Amount</string>
+    <string name="currency">Currency</string>
+    <string name="expense_type">Type of Expense</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="claimant">Claimant</string>
+    <string name="payment_status">Payment Status</string>
+    <string name="description">Description</string>
+    <string name="location">Location</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="delete_expense">Delete Expense</string>
+    <string name="confirm_expense">Confirm &amp; Save Expense</string>
+    <string name="attach_receipt">Attach Receipt</string>
+    <string name="capture_receipt">Capture Receipt</string>
+    <string name="get_location">Get Current Location</string>
+
+    <!-- Expense Types -->
+    <string name="type_travel">Travel</string>
+    <string name="type_equipment">Equipment</string>
+    <string name="type_materials">Materials</string>
+    <string name="type_services">Services</string>
+    <string name="type_software">Software / Licenses</string>
+    <string name="type_labour">Labour Costs</string>
+    <string name="type_utilities">Utilities</string>
+    <string name="type_misc">Miscellaneous</string>
+
+    <!-- Payment Methods -->
+    <string name="method_cash">Cash</string>
+    <string name="method_credit_card">Credit Card</string>
+    <string name="method_bank_transfer">Bank Transfer</string>
+    <string name="method_cheque">Cheque</string>
+
+    <!-- Payment Status -->
+    <string name="pay_paid">Paid</string>
+    <string name="pay_pending">Pending</string>
+    <string name="pay_reimbursed">Reimbursed</string>
+
+    <!-- Expense Validation -->
+    <string name="err_amount">Please enter a valid amount</string>
+    <string name="err_claimant">Please enter the claimant name</string>
+    <string name="err_expense_type">Please select an expense type</string>
+    <string name="err_payment_method">Please select a payment method</string>
+    <string name="err_payment_status">Please select a payment status</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search projects…</string>
+    <string name="search_expenses_hint">Search by claimant or description…</string>
+    <string name="filter_projects">Filter projects</string>
+    <string name="advanced_search">Advanced Search</string>
+    <string name="filter_by_date">Filter by Date</string>
+    <string name="filter_by_status">Filter by Status</string>
+    <string name="filter_by_manager">Filter by Manager</string>
+    <string name="no_results">No matching projects found</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="apply_filters">Apply Filters</string>
+
+    <!-- Advanced Search & Filter (Feature D) -->
+    <string name="filter_expenses">Filter Expenses</string>
+    <string name="date_range">Date Range</string>
+    <string name="from_date">From</string>
+    <string name="to_date">To</string>
+    <string name="amount_range_usd">Amount (USD)</string>
+    <string name="min_amount">Min</string>
+    <string name="max_amount">Max</string>
+    <string name="err_amount_range">Minimum cannot exceed maximum</string>
+    <string name="sort_by">Sort By</string>
+    <string name="sort_by_date">Date</string>
+    <string name="sort_by_amount">Amount</string>
+    <string name="order">Order</string>
+    <string name="sort_desc">Newest / Highest</string>
+    <string name="sort_asc">Oldest / Lowest</string>
+    <string name="no_expenses_found">No expenses match your search</string>
+    <string name="no_projects_found">No matching projects found</string>
+    <string name="search_projects">Search Projects</string>
+    <string name="search_expenses">Search Expenses</string>
+
+    <!-- Payment Status (display names) -->
+    <string name="status_approved">Approved</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_pending">Pending</string>
+
+    <!-- Sync -->
+    <string name="sync_to_cloud">Sync to Cloud</string>
+    <string name="sync_all">Sync Now</string>
+    <string name="sync_in_progress">Syncing…</string>
+    <string name="sync_success">Sync completed successfully</string>
+    <string name="sync_failed">Sync failed</string>
+    <string name="sync_no_network">No internet connection</string>
+    <string name="synced_at">Last synced: %s</string>
+    <string name="not_synced">Not synced yet</string>
+    <string name="sync_status">Sync Status</string>
+    <string name="projects_to_sync">%d project(s) pending upload</string>
+    <string name="items_pending_upload">%1$d project(s) and %2$d expense(s) pending upload</string>
+    <string name="projects_only_pending">%d project(s) pending upload</string>
+    <string name="expenses_only_pending">%d expense(s) pending upload</string>
+    <string name="all_synced">All local items are synced</string>
+    <string name="ready_to_sync">No local uploads pending — sync will still check for new server updates</string>
+    <string name="sync_wait_for_connection">No local uploads pending — reconnect to check for new server updates</string>
+    <string name="sync_checking_server_updates">Sync in progress — checking for new server updates</string>
+
+    <!-- Sync phases (InProgress state) -->
+    <string name="sync_phase_pushing_projects">Pushing projects…</string>
+    <string name="sync_phase_pulling_projects">Restoring projects…</string>
+    <string name="sync_phase_pushing_expenses">Pushing expenses…</string>
+    <string name="sync_phase_pushing_receipts">Uploading receipts…</string>
+    <string name="sync_phase_pulling_expenses">Pulling new expenses…</string>
+    <string name="sync_phase_pulling_receipts">Downloading receipts…</string>
+
+    <!-- Sync results -->
+    <string name="sync_up_to_date">Everything is up to date</string>
+    <string name="sync_snackbar_changes">Sync complete — %d item(s) changed</string>
+    <string name="sync_snackbar_up_to_date">Everything is up to date — no changes needed</string>
+
+    <!-- Actions -->
+    <string name="save">Save</string>
+    <string name="save_project">Save Project</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="confirm">Confirm</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="done">Done</string>
+    <string name="ok">OK</string>
+    <string name="retry">Retry</string>
+
+    <!-- Dialogs -->
+    <string name="confirm_delete_project_title">Delete Project?</string>
+    <string name="confirm_delete_project_message">This will permanently delete the project and all its expenses. This action cannot be undone.</string>
+    <string name="confirm_delete_expense_title">Delete Expense?</string>
+    <string name="confirm_delete_expense_message">This expense record will be permanently deleted.</string>
+
+    <!-- Batch delete -->
+    <string name="confirm_batch_delete_projects_title">Delete Projects?</string>
+    <string name="confirm_batch_delete_expenses_title">Delete Expenses?</string>
+    <string name="projects_deleted">%d project(s) deleted</string>
+    <string name="expenses_deleted">%d expense(s) deleted</string>
+
+    <!-- Reset Database -->
+    <string name="reset_database">Reset Database</string>
+    <string name="confirm_reset_database_title">Reset Database?</string>
+    <string name="confirm_reset_database_message">This will permanently delete ALL local projects and expenses. This action CANNOT be undone. Unsynced data will be lost forever.</string>
+    <string name="database_reset_success">Database reset successfully</string>
+    <string name="database_reset_failed">Failed to reset database</string>
+
+    <!-- Plurals -->
+    <plurals name="selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <plurals name="projects_count_plural">
+        <item quantity="one">1 project</item>
+        <item quantity="other">%d projects</item>
+    </plurals>
+    <plurals name="confirm_batch_delete_projects_message">
+        <item quantity="one">Are you sure you want to delete %d project? This will also delete all associated expenses.</item>
+        <item quantity="other">Are you sure you want to delete %d projects? This will also delete all associated expenses.</item>
+    </plurals>
+    <plurals name="confirm_batch_delete_expenses_message">
+        <item quantity="one">Are you sure you want to delete %d expense?</item>
+        <item quantity="other">Are you sure you want to delete %d expenses?</item>
+    </plurals>
+
+    <!-- OCC conflict dialog (blocking) -->
+    <string name="conflict_dialog_title">Sync Conflict</string>
+    <string name="conflict_dialog_message">This expense was changed on the server while you were offline. How would you like to resolve it?</string>
+    <string name="conflict_dialog_force_push">Keep Local</string>
+    <string name="conflict_dialog_accept_server">Use Server</string>
+
+    <!-- OCC conflict snackbar -->
+    <plurals name="conflict_snackbar_message">
+        <item quantity="one">Some expenses were modified by users. Your local changes for %d item were discarded to keep data up-to-date.</item>
+        <item quantity="other">Some expenses were modified by users. Your local changes for %d items were discarded to keep data up-to-date.</item>
+    </plurals>
+    <string name="conflict_snackbar_action">OK</string>
+
+    <!-- Empty states -->
+    <string name="project_deleted">Project deleted</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="no_projects">No projects yet</string>
+    <string name="no_projects_hint">Tap + to add your first project</string>
+    <string name="no_expenses">No expenses recorded</string>
+    <string name="no_expenses_hint">Tap + to add an expense</string>
+    <string name="no_expenses_found_hint">Try adjusting your search or filters</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_rationale">Camera permission is needed to capture receipt photos</string>
+    <string name="location_permission_rationale">Location permission is needed to auto-fill the expense location</string>
+    <string name="grant_permission">Grant Permission</string>
+
+    <!-- Date / Currency -->
+    <string name="date_format">dd MMM yyyy</string>
+    <string name="currency_format">$%,.2f</string>
+
+    <!-- Financial Dashboard -->
+    <string name="financial_overview">FINANCIAL OVERVIEW</string>
+    <string name="total_expenses">Total Expenses</string>
+    <string name="records">Records</string>
+    <string name="paid">Paid</string>
+    <string name="pending">Pending</string>
+    <string name="budget">Budget</string>
+    <string name="spent">Spent</string>
+    <string name="budget_progress">%1$s of %2$s</string>
+    <string name="budget_used_percent">%1$d%% used</string>
+
+    <!-- ─── Auth ─────────────────────────────────────────────────────────────── -->
+    <string name="app_name_admin">Expense Tracker Admin</string>
+    <string name="admin_app_badge">Admin App</string>
+    <string name="admin_sign_in_hint">Sign in to manage projects offline and sync securely later.</string>
+
+    <!-- Auth screen labels -->
+    <string name="sign_in">Sign In</string>
+    <string name="register">Register</string>
+    <string name="sign_in_continue">Sign in to continue</string>
+    <string name="create_account_title">Create Account</string>
+    <string name="create_account_subtitle">Join Expense Tracker Admin today</string>
+    <string name="create_account">Create Account</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="creating_account">Creating account…</string>
+
+    <!-- Auth link text -->
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Auth snackbar / success messages -->
+    <string name="account_created_success">Account created! Please sign in with your credentials.</string>
+    <string name="signed_out_success">Signed out successfully.</string>
+    <string name="sign_out">Sign Out</string>
+
+    <!-- Sign Out Bottom Sheet -->
+    <string name="sign_out_title">Sign Out?</string>
+    <string name="sign_out_message">Are you sure you want to sign out of your admin account? You will need to sign in again to access the Admin App.</string>
+
+    <!-- Reset Database Bottom Sheet -->
+    <string name="reset_database_title">Reset Database?</string>
+    <string name="reset_database_message">This will permanently delete ALL local projects and expenses stored on this device. This action CANNOT be undone. Unsynced data will be lost forever.</string>
+
+    <!-- Auth validation errors (displayed to user, not raw Supabase messages) -->
+    <string name="err_email_required">Please enter your email address.</string>
+    <string name="err_password_required">Please enter your password.</string>
+    <string name="err_invalid_email">Please enter a valid email address.</string>
+    <string name="err_password_too_short">Password must be at least 6 characters.</string>
+    <string name="err_passwords_not_match">Passwords do not match.</string>
+    <string name="err_confirm_password_required">Please confirm your password.</string>
+    <string name="err_invalid_credentials">Incorrect email or password. Please try again.</string>
+    <string name="err_email_not_confirmed">Please confirm your email address before signing in.</string>
+    <string name="err_user_already_registered">An account with this email already exists.</string>
+    <string name="err_network">Network error. Please check your internet connection.</string>
+    <string name="err_too_many_requests">Too many attempts. Please try again later.</string>
+    <string name="err_unknown">Something went wrong. Please try again.</string>
+</resources>

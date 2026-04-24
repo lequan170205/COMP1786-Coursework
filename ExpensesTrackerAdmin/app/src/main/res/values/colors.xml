@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette — Indigo Ledger "Financial Atelier" -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="accent">#4F46E5</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status colours — Project -->
+    <color name="status_active">#2E7D32</color>
+    <color name="status_completed">#464555</color>
+    <color name="status_on_hold">#F59E0B</color>
+
+    <!-- Status colours — generic -->
+    <color name="success">#10B981</color>
+    <color name="success_bg">#D1FAE5</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_bg">#FEF3C7</color>
+
+    <!-- Payment status — text colours -->
+    <color name="payment_paid">#10B981</color>
+    <color name="payment_pending">#F59E0B</color>
+    <color name="payment_reimbursed">#1565C0</color>
+    <color name="payment_approved">#4F46E5</color>
+    <color name="payment_rejected">#EF4444</color>
+
+    <!-- Payment status — background colours -->
+    <color name="payment_paid_bg">#D1FAE5</color>
+    <color name="payment_pending_bg">#FEF3C7</color>
+    <color name="payment_reimbursed_bg">#DBEAFE</color>
+    <color name="payment_approved_bg">#EEF2FF</color>
+    <color name="payment_rejected_bg">#FEE2E2</color>
+
+    <!-- Expense type chips — retained as semantic light tints -->
+    <color name="chip_travel">#E3F2FD</color>
+    <color name="chip_equipment">#F3E5F5</color>
+    <color name="chip_materials">#E8F5E9</color>
+    <color name="chip_services">#FFF3E0</color>
+    <color name="chip_software">#E0F7FA</color>
+    <color name="chip_labour">#FCE4EC</color>
+    <color name="chip_utilities">#F1F8E9</color>
+    <color name="chip_misc">#ECEFF1</color>
+
+    <!-- Utility -->
+    <color name="error">#EF4444</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Extended palette (User App consistency) -->
+    <color name="outline">#777587</color>
+    <color name="outline_variant">#C7C4D8</color>
+    <color name="ripple">#1F000000</color>
+    <color name="filter_badge">#EF4444</color>
+</resources>

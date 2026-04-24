@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:app="http://schemas.android.com/apk/res-auto">
+    <declare-styleable name="LoadingButton">
+        <attr name="loadingText" format="string" />
+        <attr name="loadingSpinnerDrawable" format="reference" />
+    </declare-styleable>
+</resources>

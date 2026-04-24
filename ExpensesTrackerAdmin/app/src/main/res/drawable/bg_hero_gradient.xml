@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradient from indigo start to primary end (top to bottom) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="180"
+                android:startColor="#3525cd"
+                android:endColor="#4f46e5"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

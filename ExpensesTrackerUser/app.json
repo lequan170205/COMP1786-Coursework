@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "expense-tracker-app",
+    "slug": "expense-tracker-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.leanhquan.expense-tracker-app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to tag expenses with where they occurred.",
+        "NSCameraUsageDescription": "This app uses your camera to photograph receipts for expense records.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photo library to attach receipt images to expenses."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.leanhquan.expensetrackerapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "scheme": "expense-tracker-app",
+    "plugins": [
+      "expo-secure-store",
+      "expo-router",
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}

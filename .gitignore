@@ -1,0 +1,43 @@
+# =========================
+# MACOS / WINDOWS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / EDITOR
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# KOTLIN / ANDROID / GRADLE
+# =========================
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+/ExpensesTrackerApi/build/
+/ExpensesTrackerApi/app/build/
+
+# =========================
+# EXPO / REACT NATIVE / NODE
+# =========================
+node_modules/
+.expo/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# =========================
+# BẢO MẬT (QUAN TRỌNG)
+# =========================
+.env
+.env.local
+.env.development
+.env.test
+.env.production

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Read-only confirmation summary included inside ProjectFormFragment -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="1dp">
+
+    <LinearLayout
+        android:id="@+id/summaryContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Project Code -->
+        <include
+            android:id="@+id/rowCode"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Project Name -->
+        <include
+            android:id="@+id/rowName"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Description -->
+        <include
+            android:id="@+id/rowDescription"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Dates -->
+        <include
+            android:id="@+id/rowDates"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Manager -->
+        <include
+            android:id="@+id/rowManager"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Budget -->
+        <include
+            android:id="@+id/rowBudget"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Status -->
+        <include
+            android:id="@+id/rowStatus"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Special Requirements -->
+        <include
+            android:id="@+id/rowSpecialReqs"
+            layout="@layout/view_key_value_row" />
+
+        <!-- Client / Department -->
+        <include
+            android:id="@+id/rowClientDept"
+            layout="@layout/view_key_value_row" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
